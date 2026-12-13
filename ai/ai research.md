@@ -9,7 +9,7 @@ tags:
 
 # AI Research
 
-232 条研究、工具与资料速查。链接复核日期：2026-11-29。项目、论文、权重和演示用途不同，以各条「入口」和「用处」说明为准；未独立复现作者结果。
+291 条研究、工具与资料速查。最近一批链接复核日期：2026-12-13。项目、论文、权重和演示用途不同，以各条「入口」和「用处」说明为准；未独立复现作者结果。
 
 ## 按任务找
 
@@ -24,6 +24,9 @@ tags:
 - **按描述找物体并提取轮廓：** [[#WeVisOne-VL]] 输出坐标、分割掩码或透明度，也可读图中文字。
 - **连续改稿、布局和像素模型：** [[#Ideogram 4.5]] 对照多轮局部编辑；[[#FLUX 3 Image]] 用参考图和框约束版式；[[#PixelUMM]] 对照同一模型直接读写图像和视频像素。
 - **做透明设计素材或试小型文生图：** [[#Ming-Image-0.1-Design]] 生成设计稿和透明背景；[[#Supra2-IMG]] 比较约 100M 参数模型的低分辨率出图。
+- **做矢量化、抠图或批量改图：** [[#Unlimited SVG]] 从截图生成可编辑 SVG；[[#BEN3]] 做前景分割；[[#FLUX 3.1 Image]] 对照 fast 与 quality 两档。
+- **理解图像与空间：** [[#VisionPsy2]] 在端侧读图和文档；[[#Molmo 3]] 做图视频定位、分割与 3D 推理。
+- **做高分辨率设计稿或本地精准改图：** [[#Nano Banana 3]] 在线做版式、透明素材和连续改稿；[[#Ideogram 4.6 Dev]] 用量化权重在本地改图。
 
 ### 3D 重建、换视角与仿真资产
 
@@ -37,6 +40,9 @@ tags:
 - **按点拆分 3D 部件：** [[#Point2Part]] 用每个部件一个点提示拆网格，或从单图生成可分离的部件。
 - **把单图变成分件式 3D 场景：** [[#Mira-Scene]] 组合物体网格及场景布局；[[#GAE]] 联合生成可对齐的画面和几何。
 - **为已有视频换机位：** [[#Meridian]] 先预览点云和相机轨迹，再生成新视角。
+- **拼接、生成或分割三维资产：** [[#AnyStitch]] 拼接有大视差的照片；[[#Hy3D 3.6]] 生成高模与 PBR 贴图；[[#Entity3R]] 跨视角定位和分割物体。
+- **做可变形仿真和可操作资产：** [[#Neural Deformable Optimizer]] 解算多层布料；[[#USDCraft v2]] 从照片生成可在 Isaac Sim 里操作的 USD。
+- **换机位、拼接视角或对齐网格：** [[#Ref-Renderer]] 用参考图保持新入镜物体的外观；[[#GeoStitch]] 用 3D 几何拼图和视频；[[#Generate, Track, Match]] 在两份 3D 形状间做稠密对应。
 
 ### 视频生成、动画与超分
 
@@ -50,6 +56,10 @@ tags:
 - **改善少步生成的多样性：** [[#ReDiverse]] 检查换种子后是否仍雷同。
 - **做高分视频或比较少步蒸馏：** [[#SoL-Refiner]] 一步精修低清草稿；[[#DMAD]] 用对抗判别蒸馏图像和音视频；[[#PDMD]] 用投影修正少步蒸馏更新。
 - **生成全身人物与物体的联合动画：** [[#PAMI]] 用身体部位约束物体轨迹和接触。
+- **改焦点、灯光或合成多项视频修改：** [[#RefocusCraft]] 改焦和景深；[[#FiatLux]] 预演灯光后重打光；[[#TACO-Zero]] 对齐多条指令与各自参考图。
+- **生成同步有声短片：** [[#SANA-Video 2.5]] 查少步生成、参考条件与单卡实测口径。
+- **做实时数字人或编辑直播画面：** [[#Vidu Stream（Vidu S3）]] 用托管的交互和流式编辑；[[#SenseNova Realita]] 用开放权重研究实时音画与中途动作切换。
+- **做短片、动作分镜或多参考带声视频：** [[#HappyWan]] 在线生成和编辑；[[#CodeV]] 先把动作和运镜写成可运行的代理场景；[[#FLUX 3.1 Video]] 把图、视频和音频一起作为参考。
 
 ### 语音合成、转写与媒体理解
 
@@ -62,6 +72,10 @@ tags:
 - **导演配音或做批量语音：** [[#Gemini 3.8 TTS]] 用 Flash 做角色音色与对白，用 Flash-Lite 做批量配音。
 - **实时字幕、对话与同传：** [[#R2T2]] 输出不会回改的字幕；[[#Gemini 3.8 Live]] 做低延迟语音交互；[[#Qwen 3.8 Live Translate]] 做流式字幕和语音同传。
 - **把音视频理解成文字：** [[#Qwen 3.8 Omni Flash]] 整理会议、回答视频问题或抽取字幕，不是语音回复模型。
+- **做全场景音轨或流式配音：** [[#Seed Audio 1.5]] 看配乐音效、分轨和视频配音；[[#VelvetVoice]] 试本地可控 TTS；[[#Higgs TTS 3.1]] 边收文本边出音频和时间戳。
+- **做实时对话、同传或转写：** [[#Gemini 4 Live 与 Live Translate]] 区分实时交互与同传；[[#Haru-122B-A10B-Preview]] 试开放权重的全双工对话；[[#MAI Transcribe 2.5]] 带术语表转写并区分说话人。
+- **做伴奏或本地生成整曲：** [[#Magenta RealTime 3]] 听输入并实时接奏；[[#ACE Music v1 Flash]] 本地生成歌曲并流式试听。
+- **对比转写与语音工具调用：** [[#Gemini Transcribe 1 与 Transcribe Live 1]] 选长录音批处理或通话流式转写；[[#SOV-Omni-1-Mini]] 直接从语音生成文字或工具调用。
 
 ### 交互世界模型与游戏
 
@@ -74,6 +88,8 @@ tags:
 - **从单图、全景或视频漫游：** [[#InSpatio-World 1.5]] 试大范围换视角和动态场景的后续视角预测。
 - **检查长程漫游中的场景记忆：** [[#WorldCrafter]] 让相机绕回旧地点，比较外观、几何和轨迹控制。
 - **看持久世界与跨任务控制：** [[#Jing Dao]] 将共享世界状态与第一人称渲染分开；[[#Odyssey-3]] 看同一视觉底座如何接不同动作策略。
+- **保持多人漫游的一致性：** [[#A Mesh to Remember]] 把外观存到 3D 表面；[[#Synchro]] 联合生成多个视点并追踪时间。
+- **做可玩游戏或合成驾驶场景：** [[#Game-Anything]] 验证可玩规则并输出训练环境；[[#Kandinsky World Model 1.5]] 按路线或参考帧生成道路视频。
 
 ### 机器人、运动重定向与控制
 
@@ -83,11 +99,13 @@ tags:
 - **看真机足地接触和全身协调：** [[#TactileStep]] 用足底压力调节落脚；[[#Robot badminton]] 看人形机器人和人连续对打。
 - **试机械臂动作模型或看仿真迁移：** [[#FLUX 3 Action]] 从观察和任务描述预测机械臂动作；[[#Skild AI soccer]] 看足球自博弈策略上真机的演示。
 - **让机器人看示范后适应新任务：** [[#GPT-Policy]] 用示范、任务上下文和执行反馈闭环调整，不为每个任务重新训练。
+- **做导航或全身动作追踪：** [[#LightNav 0.5]] 比较仿真到多种机器人本体的导航；[[#Holosoma Tracker]] 查 Unitree G1 的跟踪与部署基线。
+- **查实机负载演示、遥操作演示与任务技能：** [[#MuscleMan]] 看全身协同搬运；[[#EngineAI 人形机器人演示|Engine AI humanoid robot]] 看公开演示和证据局限；[[#Unitree RobotSkills]] 查官方任务与机型兼容表。
 
 ### 语言模型、推理与翻译
 
 - **试本地翻译与编码：** [[#Hy-MT3]] 的 1.8B GGUF 可作离线翻译起点；[[#Maxwell V1 Flash]] 看长上下文稀疏注意力；[[#SenseNova Loop 9B]]、[[#Inkling 2 Mini]]、[[#GLM-5.4]] 可对照循环计算方案。
-- **比较复杂规划与日常执行**　[[#Gemini 4 Carbon]] 试跨模块难题，[[#Gemini 4 Hydrogen]] 试快速编码迭代，[[#GPT-6.1 Terra]] 处理截图和桌面操作，[[#Muse Ember]] 执行批量子任务，[[#Fable 5.2 review]] 提供第三方多工具案例。
+- **比较复杂规划与日常执行**　[[#Gemini 4 Carbon]] 试跨模块难题，[[#Gemini 4 Hydrogen]] 试快速编码迭代，[[#GPT-6.1 Terra]] 处理截图和桌面操作，[[#Muse Ember|Muse Ember 1.1]] 执行批量子任务，[[#Fable 5.2 review]] 提供第三方多工具案例。
 - **比较托管的复杂推理模型：** [[#Gemini 4 Argon]] 试长上下文代码与跨文档推理；[[#Muse Wonder]] 试长任务规划和复核。
 - **试长上下文多模态模型：** [[#Kimi K3.1 Pro]] 做复杂编码和跨文档研究；[[#MiniMax M3.1 Flash]] 看图或视频后做代码和桌面操作。
 - **试自托管编程与推理**　[[#Nanbeige4.3-33B]] 试长程编程，[[#Apex 35B]] 试科研代码与仿真，[[#Groot]] 试长上下文图文任务，[[#Clover 35B]] 测扩散语言模型的生成延迟。
@@ -102,6 +120,10 @@ tags:
 - **解析图文、视频与音频：** [[#Dots3 Note]] 做多模态输入、文本输出，不是 OpenAI Dots。
 - **在本地跑受限工具调用或小内存图文模型：** [[#Needle 3]] 把命令转成 JSON；[[#Bonsai 2 27B]] 对比三值权重和实际显存开销。
 - **选开放权重的协作或数学模型：** [[#Occamy 1.0]] 测长任务和文件协作；[[#ZGCM-1]] 查数学、工具检索及公开训练配方。
+- **选托管旗舰或开放权重代码模型：** [[#MiniMax M4]] 看长程多模态和权重状态；[[#Step 5]] 查正式版 API；[[#Amazon Ergo]] 比较 Bedrock 与自部署。
+- **做开放训练或本地图文实验：** [[#Olmicro]] 查完整训练轨迹；[[#Qwen4-35B-A3B]] 核对长上下文、量化和完整权重占用。
+- **做长任务或试小模型本地工具调用：** [[#GPT-6.3 Astra]] 对照音视频理解与持久模式；[[#Nanbeige4.3-3B]] 比较思考、非思考两档的工具任务。
+- **研究长上下文推理基础设施：** [[#MiniMax Sparse Attention 2]] 选择要读取的 KV 块；[[#MFlashKV]] 把部分缓存放到 SSD 并异步预取。
 
 ### 智能体编排与交互界面
 
@@ -132,6 +154,8 @@ tags:
 - **读科研模型及候选材料证据：** [[#AlphaProtein Novo]] 看酶设计论文的证据边界；[[#Botanic 1]] 看植物基因组模型的评测；[[#Room temp magnetic semiconductors]] 区分材料计算预测和已有实测。
 - **研究智能体如何检索与复核证据：** [[#Sage-A1.5]] 对照任务分解与自复核；[[#OpenAI research agents]] 阅读并行分析已有数据的案例。
 - **区分初步发现与已验证能力：** [[#Gene discovery]] 看候选发现与功能验证的边界；[[#Project Suncatcher]] 区分已入轨原型和未来的轨道算力计划。
+- **查细胞磷酸化信号候选：** [[#AlphaFold Kinome]] 从 AlphaFold DB 查候选激酶与置信度。
+- **研究神经网络的权重表示：** [[#Theta]] 把模型权重编码成可比较、可重建的表示。
 
 ### 数学、物理与模型安全
 
@@ -141,6 +165,8 @@ tags:
 - **核对证明或历史材料：** [[#Plasma conjecture|Grad 猜想]] 对照 Lean 证明和独立的解析算例；[[#Napoleon code cracked|马尔蒙密信]] 对照译文、原件与待定符号。
 - **读本地安全模型评测：** [[#Aikido Altar]] 区分已知问题复查与真实代码审计的证据范围。
 - **区分历史解读和现代安全披露：** [[#Decrypting German Enigma]] 复查 1941 年电报及档案证据；[[#OpenAI 安全披露（Hacktron）]] 查修补与防护边界。
+- **核对密码迁移或数学新结果：** [[#Post-quantum cryptography]] 查产业声明和 NIST 标准；[[#OpenAI Math：Exotic Four-Spheres]] 查第 381 组手稿和 Lean 核验范围。
+- **查数学命题、Lean 形式化和研究轨迹：** [[#Levent Alpöge：41 个 Lean 命题|Levent Alpöge]] 看未附证明的原始陈述；[[#Formal Papers 与 PaperLib]] 核对形式化与公理依赖；[[#HY-Math]] 看题集、解法和多次运行轨迹。
 
 ### 公司与监管披露
 
@@ -394,6 +420,84 @@ tags:
 - **用处：** 做小参数文生图实验，检查构图、物体数量和可读文字；不要把作者针对模型大小的评价外推到高分辨率商用画质。提供 Apache-2.0 检查点，实际内存还要计入独立文本编码器和运行时。
 - **入口：** [模型卡、样图和权重](https://huggingface.co/SupraLabs/Supra2-IMG)。
 
+### Unlimited SVG
+
+- **要点：** 百度的图像转 SVG 项目，把视觉内容转换成包含坐标、文字和图层的可渲染代码，模型每 token 约激活 0.5B 参数。已提供代码、模型卡和在线演示。
+- **用处：** 把截图、图表、图标和版式转成可编辑的矢量草稿。重点核对小字、遮挡和图层分组；输出 SVG 不等于恢复了原始设计稿。
+- **入口：** [项目与对照样例](https://unlimited-svg.github.io/) · [代码](https://github.com/baidu/Unlimited-SVG) · [模型卡与权重](https://huggingface.co/baidu/Unlimited-SVG)。
+
+### BEN3
+
+- **要点：** BackgroundErase 的前景分割模型。保留冻结生成器提出的三个软掩码，由融合网络综合选择边界，而不是整张图只用一个候选。
+- **用处：** 对照抠图里的细发丝、孔洞和相邻物体，优先检查实际素材上的边界质量。已上线 BackgroundErase API；旧 BEN、BEN2 的权重入口不是 BEN3 下载页。
+- **入口：** [研究、论文和分割对照](https://backgrounderase.com/research/ben3) · [API 发布说明](https://backgrounderase.com/blog/ben3-is-live)。
+
+### AnyStitch
+
+- **要点：** 用相机位姿和深度把有明显视差的照片投影到公共视图，再用扩散模型合成缺口并处理重影。仓库提供改进版 v1 和论文检查点。
+- **用处：** 拼接近景和远景相对位移大的照片；分清原始像素与生成补全。复现论文用原检查点和旧推理入口；项目依赖其他几何与图像底模，不能把演示最大尺寸当成通用能力。
+- **入口：** [项目与交互对照](https://cecret3350.github.io/AnyStitch/) · [推理代码、检查点与复现条件](https://github.com/cecret3350/AnyStitch)。
+
+### FLUX 3.1 Image
+
+- **要点：** Black Forest Labs 的托管图像生成与编辑更新，支持多参考、局部修改与最高 4K 输出。提供 fast 和 quality 两档功能相同、速度与细节取舍不同的服务。
+- **用处：** 批量改商品图时先用 fast 试成本，再用 quality 比文字、纹理和多参考一致性。已在 Image Studio 和 BFL API 提供；企业权重授权不等于已经公开下载，也不是 [[#FLUX 3 Image Klein]]。
+- **入口：** [官方发布、分辨率与模式对照](https://bfl.ai/blog/flux-3-1)。
+
+### Hy3D 3.6
+
+- **要点：** 腾讯的专业 3D 资产生成模型，强调根据参考图还原轮廓、细节和高面数几何，并生成 PBR 材质贴图。官方发布确认腾讯云 TokenHub API 及创作产品接入。
+- **用处：** 做角色、服饰或复杂道具的高模草稿；生产前再检查拓扑、面数、UV 和材质。该公告说的是服务发布，不是公开权重。
+- **入口：** [腾讯官方发布、样例与接入说明](https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/)。
+
+### Entity3R
+
+- **要点：** 从多视角图像或视频联合估计相机、深度与类别无关的 3D／4D 实体掩码。用全局对象查询做跨视角、跨时间分割，不依赖事后聚类。
+- **用处：** 对照动态场景中的物体身份连续性、遮挡和细小边界。项目有论文和演示，仓库仍把完整代码和 EntityWorld 数据列为待发布。
+- **入口：** [项目与重建演示](https://liujf1226.github.io/Entity3R/) · [论文](https://arxiv.org/abs/2611.35909) · [发布进度](https://github.com/LiuJF1226/Entity3R)。
+
+### Nano Banana 3
+
+- **要点：** Google DeepMind 的托管图像生成与编辑模型，支持多轮参考图编辑、透明素材和分层输出。官方页面展示 2K、4K 与 8K 结果；具体输出档位依产品入口和 API 规格。
+- **用处：** 给同一商品或角色做多张构图一致的设计稿，或为海报和广告拆出可复用素材。交付前逐张检查小字、细边和透明区域；与 [[#Nano Banana 2.1]] 是不同版本，不是本地权重。
+- **入口：** [Google DeepMind 官方模型页与示例](https://deepmind.google/models/nano-banana/nano-banana-3/) · [Gemini API 图像生成文档](https://ai.google.dev/gemini-api/docs/image-generation)。
+
+### Ideogram 4.6 Dev
+
+- **要点：** 9.3B 开放权重的精准图像编辑模型，支持多参考和最高 4096 × 4096 像素的输出，可选 BF16、FP8 和 NF4；官方称量化版可装入单张 24 GB 显卡。
+- **用处：** 本地做商品图和局部改稿，先用较小分辨率测试保留区域、文字和显存；托管 [[#Ideogram 4.6]] 的 Precise Edit 还有未包含在 Dev 版的组件。代码为 Apache-2.0，权重另有许可，商用前核对条款。
+- **入口：** [规格、安装与许可](https://ideogram.ai/models/4.6-dev/) · [官方权重与模型卡](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)。
+
+### Neural Deformable Optimizer
+
+- **要点：** NeDO 是布料仿真的可迭代学习型求解器，以隐式积分的增量势能做无监督训练，求解过程中仍可加入防穿透的数值步骤。作者在单卡测试中展示了 4.5 万三角形双层衣物的实时仿真。
+- **用处：** 试多层衣物、柔性材质和碰撞约束；按帧时、残差与穿透率比较不同迭代预算。作者结果不是对任意网格、材质或硬件的保证。
+- **入口：** [项目页、论文与实测演示](https://zhoujingyu.com/nedo/) · [求解器代码与复现说明](https://github.com/zhojyu/nedo)。
+
+### USDCraft v2
+
+- **要点：** NVIDIA 等团队把照片转成带物理定义的分件程序，覆盖刚体、线缆、薄壳和软体，再用 Isaac Sim 的动作测试筛查生成的 USD；用失败案例改进生成流程。
+- **用处：** 为仿真准备可拉、可折或可抓取的资产。先对照 DailyAct 的动作测试，再验证自己任务所需的接触、关节约束和材料参数，不只看资产外观。
+- **入口：** [项目页、动作样例与 DailyAct](https://nvlabs.github.io/USDCraft/v2/) · [官方代码](https://github.com/NVlabs/USDCraft) · [Daily-10K 数据集](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K)。
+
+### Ref-Renderer
+
+- **要点：** 用无纹理的粗 3D 几何指定物体位置，用每个物体一次编码并缓存的参考图指定外观。在相机移动时，生成开场画面外的新入镜物体，并让它们保持可识别的外观。
+- **用处：** 对照粗几何与参考图如何分工，特别是换视角后新增物体是否保留花纹、形状和身份。不等同于从视频恢复高精度 3D；项目页当时仍标注代码待发布。
+- **入口：** [作者项目页、论文与交互对照](https://aawangas.github.io/ref-renderer/)。
+
+### GeoStitch
+
+- **要点：** 将有重叠的照片或视频放到多视点 3D 画布上，交替修正相机参数和场景深度；视频再利用邻帧一致性。目标是减少仅用 2D 变形造成的折线、拉伸和重影。
+- **用处：** 拼接近景遮挡或存在大视差的双相机画面，检查接缝直线、空洞与视频抖动。项目页提供演示，代码标注待发布；与 [[#AnyStitch]] 可做同样例对照。
+- **入口：** [项目页与拼接对照](https://geostitch.github.io/) · [论文](https://arxiv.org/abs/2612.07843)。
+
+### Generate, Track, Match
+
+- **要点：** GTM 把源和目标 3D 形状从多个视角渲染成图像，用预训练视频模型生成过渡，再追踪像素并反投影到 3D，融合成稠密的对应关系；不需要专门训练形状匹配模型。
+- **用处：** 试不同网格或不同姿态间的部件对应、着色迁移和对齐。检查生成过渡是否把类似零件接错；Objaverse-AniMatch 提供复杂拓扑的评测样例。
+- **入口：** [项目说明、方法与基准](https://generate-track-match.github.io/) · [论文](https://arxiv.org/abs/2612.05610) · [作者仓库](https://github.com/royvelich/gtm)。
+
 ## 音视频生成与媒体超分
 
 ### Steppe
@@ -564,6 +668,60 @@ tags:
 - **用处：** 先看几何预览，检查遮挡、人物相对位置与新取景，再生成成片。当前发布是两份 LoRA，仍需另取 H3 底模及几何组件，不是独立模型；可和 [[#Reshoot 4D]] 的工作流对照。
 - **入口：** [官方模型卡、样片与权重](https://huggingface.co/Viggle/Meridian)。
 
+### RefocusCraft
+
+- **要点：** 用弥散圆（CoC）约束景深变化，一步完成视频改焦、失焦去模糊或虚化，不必先生成一段全清晰视频。
+- **用处：** 对已有素材改变焦点或补做拉焦，特别检查前后景遮挡和跨帧边界。仓库把代码、预训练权重与数据列为待发布。
+- **入口：** [项目、论文入口和交互结果](https://generativeintelligence-hitsz.github.io/RefocusCraft/) · [仓库与发布进度](https://github.com/PearlInTheCoralSea/RefocusCraft)。
+
+### SANA-Video 2.5
+
+- **要点：** NVIDIA 的 16B 同步音视频生成模型，项目展示 5–15 秒的 768p 输出、少步学生模型及图像、视频、声音参考条件。
+- **用处：** 比较短片生成速度、口型与环境声同步。作者报告单张 GB200 上 4 步生成 5 秒带声片段约需 2.9 秒，一般显卡或不同长度不能照搬；先用论文和项目样片判断适用性。
+- **入口：** [项目、样片和测速条件](https://nvlabs.github.io/Sana/Video25/) · [论文](https://arxiv.org/abs/2611.37711)。
+
+### FiatLux
+
+- **要点：** 先用可交互的实时代理着色器预览灯光，再用预览生成的 lightgram 约束视频重打光。模型也能提取照明表示，学习加光、减光或换光照。
+- **用处：** 为已拍短片试补光、灯位变化和投影纹理。实时的是代理预览，不是最终视频生成；检查阴影、材质和帧间闪烁。
+- **入口：** [项目与可视化示例](https://jasongzy.github.io/FiatLux/) · [论文](https://arxiv.org/abs/2611.35735)。
+
+### TACO-Zero
+
+- **要点：** 无需再训练的多参考视频编辑框架。在冻结编辑器中先定位每条修改对应的视频区域，再把区域 token 分配给自己的指令和参考。
+- **用处：** 同时替换多件物体或调整多个区域，避免一条修改吞掉另一条；定位阶段会增加推理开销。项目页将代码和评测数据标为待发布。
+- **入口：** [项目、多指令样例和消融](https://kaist-viclab.github.io/taco-zero-site/) · [论文](https://arxiv.org/abs/2611.35430)。
+
+### Vidu Stream（Vidu S3）
+
+- **要点：** Vidu 的托管实时视频服务。S3-Avatar 让数字人语音互动并可被打断；S3-Editing 连续接收视频流，可在不中断输出时换服装、主体、风格或背景。
+- **用处：** 做交互讲解、虚拟直播或摄像头流的实时画面编辑。先测端到端延迟、断线恢复、音画同步；Avatar 和 Editing 是两种不同的接入，不是普通离线图生视频。
+- **入口：** [Vidu Stream 产品与示例](https://www.vidu.com/vidu-stream) · [Vidu S3 MaaS 接入文档](https://platform.vidu.cn/vidu-stream/doc)。
+
+### HappyWan
+
+- **要点：** 在线 AI 视频平台，支持从文字、参考图或首帧生成，并可编辑视频内容。所给国际域名在本次核对时重定向到中文版产品页。
+- **用处：** 快速做商品演示、短片分镜或社媒素材。先用同一参考图比较运动和人物稳定性；公开页面讲的是平台功能，不能据此判断底层权重或本地可部署性。
+- **入口：** [官方产品页](https://www.happywan.com/)。
+
+### SenseNova Realita
+
+- **要点：** 流式数字人音视频生成，输入参考图和参考音频，生成过程中可改变动作提示。官方发布权重；项目页的 LightX2V 离线测试以多张 RTX 5090 做到至少 24 fps（768p 用 8 张、544p 用 4 张）。
+- **用处：** 研究动作指令的切换延迟、连续音画和本地推理吞吐。单卡可运行与单卡实时不是一回事；落地前分别测首段、切换和持续帧率。
+- **入口：** [项目页与硬件实测](https://www.sensenova.ai/realita) · [官方项目仓库](https://github.com/OpenSenseNova/SenseNova-Realita) · [模型权重](https://huggingface.co/sensenova/SenseNova-Realita-V1.0)。
+
+### CodeV
+
+- **要点：** 用智能体先把分镜、动作和约束转成可执行的粗 3D 场景，检查通过后，再以代理场景渲染出的画面约束生成视频。CodeVid-Bench 测动作完整性、约束满足与状态一致性。
+- **用处：** 验证镜头顺序、人物走位、物体轨迹或因果关系。可先看代理场景是否正确，再定位偏差来自规划、代码还是最后渲染，不把它当成普通单步文生视频接口。
+- **入口：** [项目页、论文与分镜对照](https://codev-project.github.io/) · [作者仓库](https://github.com/robingg1/CodeV)。
+
+### FLUX 3.1 Video
+
+- **要点：** Black Forest Labs 的托管带声视频生成与编辑模型，可在同次请求组合参考图、短视频和音频；有 fast、quality 两档。它不是 [[#FLUX 3.1 Image]] 的图像编辑接口。
+- **用处：** 用商品图指定外观、动作视频指定走位、音频指定声音。先用一到三个素材生成短镜头，分别检查身份、动作和声音，而不是一次塞入大量参考或整段长片。
+- **入口：** [官方发布、示例与 API 入口](https://bfl.ai/blog/flux-3-1-video)。
+
 ## 音视频理解与语音处理
 
 ### Voice Isolator
@@ -631,6 +789,24 @@ tags:
 - **要点：** 百炼的实时音视频同传型号，ID 为 `qwen3.8-livetranslate-flash-realtime`。接收音频和图像，可输出译文文本和语音；官方文档列出 60 种源语言、29 种语音输出语言。
 - **用处：** 做跨语种字幕或口译音轨，分别测首句延迟、专名和数字保真度；语言覆盖是两份清单，不意味着 60 种都可作为语音输出。与理解后输出文本的 [[#Qwen 3.8 Omni Flash]] 分开选型。
 - **入口：** [Qwen 发布页（需浏览器加载）](https://qwen.ai/blog?id=qwen3.8-livetranslate) · [百炼官方型号规格与接口](https://help.aliyun.com/zh/model-studio/qwen3-8-livetranslate-flash-realtime)。
+
+### MAI Transcribe 2.5
+
+- **要点：** 微软的托管语音转写模型，公告列出 65 种语言、自动语言识别、说话人分离和最多 10,000 个术语提示。
+- **用处：** 转写多人会议、含专名和产品编号的录音，分别核对字词错误和发言者归属。厂商的一小时音频处理时间是其测速口径，不等于直播字幕延迟。
+- **入口：** [Microsoft AI 发布与测试（访问可能受限）](https://microsoft.ai/news/mai-transcribe-2-5/) · [Microsoft Foundry 模型页](https://ai.azure.com/catalog/models/mai-transcribe-2.5)。
+
+### Gemini Transcribe 1 与 Transcribe Live 1
+
+- **要点：** Google 的两款语音转写模型：Transcribe Live 1 面向实时通话和低延迟字幕；Transcribe 1 面向最长 8 小时的录音批转，支持词级时间戳。两者都可加入最多 1,000 个自定义词条。
+- **用处：** 实时语音代理用 Live，访谈、会议归档用批转。官方列出的最多 8 位说话人识别只针对短于 15 分钟的录音；不要套用到 8 小时批转上限。这也不是 [[#Gemini 4 Live 与 Live Translate]] 的同传模型。
+- **入口：** [Google 发布与两款规格对照](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) · [Gemini API 音频文档](https://ai.google.dev/gemini-api/docs/audio)。
+
+### SOV-Omni-1-Mini
+
+- **要点：** Salesforce 开放权重的 31.4B 英语语音模型；直接读取音频与文本上下文，输出文字或结构化工具调用，不先转写，也不直接合成语音。模型卡给出 32K 上下文，BF16 参考部署是一张 80 GB H100/H200。
+- **用处：** 试口语问答、拼读编号和语音触发工具；需要说话时另接 TTS。先用有口音、否定和更正的录音测工具参数，并核对权限和确认流程；`Mini` 不表示适合单张消费级显卡。
+- **入口：** [官方模型卡、权重与部署说明](https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini)。
 
 ## 实时语音与音乐生成
 
@@ -711,6 +887,48 @@ tags:
 - **要点：** Google 的托管实时对话系列。Live 面向日常低延迟对话，Live Extended Thinking 可在持续交谈的同时处理较复杂的推理与后台工具任务，也可结合实时视觉上下文。
 - **用处：** 用同一电话或看屏任务比较接话、插话和任务完成率。区分 Gemini API、应用和 Workspace 的可用范围；这是双向对话，不是 [[#Gemini 3.8 TTS]] 的单向合成。
 - **入口：** [官方发布、型号差异与样例](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/) · [Live API 文档](https://aistudio.google.com/docs/live-api)。
+
+### Seed Audio 1.5
+
+- **要点：** 字节 Seed 的多模态音频制作模型，用文字、已有声音或视频参考生成声轨。官方列出单次最长 6 分钟、按时间点安排对白和音效、按所需元素分轨，以及 30 多种语言的视频配音。
+- **用处：** 做短片声场、旁白、音效或配音初稿，分轨后查串音与音画同步。官方称已接入 Dreamina 等平台，不把产品上线当作权重发布。
+- **入口：** [模型与试听](https://seed.bytedance.com/en/seedaudio1_5) · [官方发布、评测与接入](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production)。
+
+### VelvetVoice
+
+- **要点：** 一步流匹配的轻量 TTS，支持流式输出、经授权参考音色、预设角色和文字控制音色、语速等，含文本归一化。模型与代码分别为 CC BY 4.0 和 Apache-2.0。
+- **用处：** 做离线旁白或试数值、缩写的朗读，分开测首次加载、首段音频和持续生成速度。首次需要下载模型，之后可本地运行。
+- **入口：** [项目、权重、样例与许可](https://github.com/ysharma3501/VelvetVoice)。
+
+### Gemini 4 Live 与 Live Translate
+
+- **要点：** Google 的两个托管实时型号。Live 用于结合声音、视频的连续交互；Live Translate 用于实时语音同传，发布文列出覆盖 70 多种语言。
+- **用处：** 对话比较插话与主动视频提醒，同传比较首句延迟、名词和回声处理。两款分批进入 AI Studio 和 Live API，Gemini 应用、Translate 与 Meet 的覆盖各不同；与 [[#Gemini 3.8 Live]] 分开。
+- **入口：** [Google 官方发布、模型差异与渠道](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)。
+
+### Higgs TTS 3.1
+
+- **要点：** Boson AI 的托管 TTS，支持把逐步到达的文字送入 WebSocket，流式返回音频及时间戳。官方列 197 种语言，支持表演和音效标签，API 型号为 `higgs-tts-3.1`。
+- **用处：** 做语音助手回复、字幕同步或可控配音。测速要包含上游文本、网络与播放，不能把厂商“最后一个词之后”的首声延迟当作端到端延迟。
+- **入口：** [官方发布、试听和 API 示例](https://www.boson.ai/blog/higgs-tts-3-1)。
+
+### Haru-122B-A10B-Preview
+
+- **要点：** higurashi 的全双工音频对话预览，可边听边发声；基于 Qwen3.5 的 122B／10B 激活 MoE，模型卡列九种语言和 Apache-2.0 权重。
+- **用处：** 与 [[#Haru 4B]] 同题看插话、应答节奏和算力取舍。BF16 下载约 247 GB，可另选量化版；它是研究预览，不是低成本端侧模型。
+- **入口：** [官方模型卡、权重及量化版本索引](https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview)。
+
+### Magenta RealTime 3
+
+- **要点：** Google 的全双工音频到音频实时伴奏模型，可边听演奏边跟随和声和节拍。可用文字或音频指定风格，并选择让模型演奏贝斯、鼓或其他声部。
+- **用处：** 试即兴陪练、为现有录音叠加声部，或做可实时交互的音乐应用。与离线整曲生成不同，先检查声卡输入回路、监听延迟和本机支持。
+- **入口：** [Magenta 官方项目、应用和插件](https://magenta.withgoogle.com/mrt3) · [官方代码与模型系列](https://github.com/magenta/magenta-realtime)。
+
+### ACE Music v1 Flash
+
+- **要点：** [[#ACE Music v1]] 的本地开放版，结合循环层、推测解码与分块解码，可在整曲结束前播放 48 kHz 双声道输出。官方在 RTX 4090 的样例报告约 5.9 秒出首段、36 秒生成整曲，未在本机复现。
+- **用处：** 用歌词和风格提示做私有音乐草稿，边试听边筛结果；网页试听上传和本机推理的隐私条件不同，旗舰 v1 的榜单名次也不能直接归给 Flash。
+- **入口：** [官方示例与硬件测速表](https://acemusic.ai/acemusic-v1-flash/) · [代码](https://github.com/ACE-Music/ACE-Music-V1-Flash) · [模型权重](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)。
 
 ## 世界模型与具身智能
 
@@ -960,6 +1178,60 @@ tags:
 - **用处：** 研究同一底座如何迁移到不同观察与动作空间。区分预训练底座、任务微调和合作方工程；官方演示说明特定配置能做什么，不证明通用即插即用，也未在该公告列出公开权重。
 - **入口：** [官方发布、实验条件与合作样例](https://odyssey.systems/introducing-odyssey-3)。
 
+### LightNav 0.5
+
+- **要点：** Light Origins 用 Light World Engine 的仿真数据训练视觉导航策略，发布文对照指令导航和真实机器人上的迁移。
+- **用处：** 用不同本体和相机配置测路线跟随与碰撞率，区分基准结果和现场环境泛化。代码和模型入口已公开，使用官方 Light License，商用需另核条款。
+- **入口：** [发布、评测与实机案例](https://www.lightorigins.com/en/blog/lightnav-0.5) · [代码与部署](https://github.com/lightorigins/LightNav-0.5) · [模型卡](https://huggingface.co/LightOriginsHQ/LightNav-0.5)。
+
+### A Mesh to Remember
+
+- **要点：** NVIDIA 等提出 M2R：把生成的视觉特征写回对应网格表面，在回访或换观察者时读取。显式网格保存几何状态，生成渲染补外观。
+- **用处：** 用重开抽屉、跟踪移动物体或多人不同机位来检查外观记忆；这是研究结果，不等于获得完整世界模型或保证所有未见区域一致。
+- **入口：** [研究项目与对照样片](https://research.nvidia.com/labs/sil/projects/m2r/) · [论文](https://arxiv.org/abs/2611.32445)。
+
+### Holosoma Tracker
+
+- **要点：** Amazon FAR 的 Unitree G1 全身动作跟踪基线。Local 用公开动作数据训练；Global 加入全局位姿观测，项目发布训练代码、ONNX 检查点、部署运行时和评测协议。
+- **用处：** 比较本体动作跟踪、全局位置误差与仿真到实机的差异。先在仿真回放确认机器人版本、观测和动作范围，再决定是否做实机测试。
+- **入口：** [项目和实机／仿真对照](https://amazon-far.github.io/holosoma-tracker/) · [官方分支、检查点和复现](https://github.com/amazon-far/holosoma/tree/release/holosoma-tracker)。
+
+### Synchro
+
+- **要点：** 1.3B 的视频世界模型，按视角和时间联合自回归，用同一模型支持单人、多玩家与第一、第三人称视点；项目展示从单图和源视频开启多人视角。
+- **用处：** 检查不同观察者是否看到同一事件、长时间转身后布局是否保持。项目帧率属于其测试设置，页面将模型发布标为审核中。
+- **入口：** [项目、多视角样片与发布状态](https://synchro-world-model.github.io/) · [论文](https://arxiv.org/abs/2612.04228)。
+
+### Game-Anything
+
+- **要点：** HKUDS 的开源游戏制作流程，将题材、知识或规则转成可玩的浏览器游戏。以独立评审和规则验证器检查游戏，再用同一模拟逻辑提供可无界面运行的训练环境。
+- **用处：** 把排队、交通或算法等规则做成交互练习，或拿种子可复现的关卡当智能体评测环境。它生成可执行规则和游戏项目，不是视频世界模型。
+- **入口：** [项目代码、GameHub 与环境 API](https://github.com/HKUDS/Game-Anything)。
+
+### Kandinsky World Model 1.5
+
+- **要点：** 基于 Kandinsky 6.0 Video Lite 适配道路场景的生成模型。发布四个检查点：基础道路视频、按标定轨迹控制相机、自回归延展、以及双参考帧之间的生成。
+- **用处：** 在同一起始画面比较运镜、天气或道路事件，制作合成驾驶素材。它输出视频，不能代替带交通动力学、传感器和闭环验证的驾驶仿真。
+- **入口：** [官方仓库、样例与推理说明](https://github.com/kandinskylab/kandinsky-wm-1.5) · [四个检查点](https://huggingface.co/kandinskylab/Kandinsky-WM-1.5-AV)。
+
+### MuscleMan
+
+- **要点：** FieldAI、CMU 和 SFU 的全身运动与操作研究。作者展示未改装的 Unitree G1 搬梯、举杠铃和推动载货地牛；315 kg 指地牛与载荷被推动的总重，不是机器人的举升载荷。
+- **用处：** 研究双手、躯干和步态如何协同分担负载。实机演示不等同于通用额定载荷或安全认证；仿真回放的载重也需和实机分别看，代码在项目页标注待发布。
+- **入口：** [作者项目、论文与仿真回放](https://muscleman-robot.github.io/) · [本批来源的 X 转载](https://x.com/OptimusMXS/status/2130810880568758487)。
+
+### EngineAI 人形机器人演示
+
+- **要点：** 本批的 Engine AI humanoid robot 链接指向 Smoke-away 转发的动作演示，文案提到后空翻。原帖未提供精确机型、实测遥操作延迟或自主性说明。
+- **用处：** 仅作实机动作表现参考；比较遥操作响应时所需的输入到动作延迟、控制链路和重复成功率，不能从短片或转发文案推定。
+- **入口：** [X 演示转发](https://x.com/SmokeAwayyy/status/2130954197541794174) · [众擎机器人官方机型目录](https://en.engineai.com.cn/)。
+
+### Unitree RobotSkills
+
+- **要点：** 宇树公开的机器人技能库，让 Codex、Claude Code 等智能体调用现成的画画、下棋、桌面整理等技能。仓库按 R1-D、R1-7a、G1-D 等实机列出任务与验证模型，不需要为现有技能重新训练。
+- **用处：** 按机器人型号查可复用技能，也可对照输入、任务流程与实机样例。视频加速并裁掉部分推理和网络等待，不应用来估算单次任务耗时。
+- **入口：** [官方仓库、技能与机型验证表](https://github.com/unitreerobotics/unitree_robotskills)。
+
 ## 语言模型与翻译
 
 ### Hy-MT3
@@ -1060,9 +1332,9 @@ tags:
 
 ### Muse Ember
 
-- **要点：** Meta Muse 家族的轻量执行模型。`muse-ember-1.0` 可输入文本、图片、视频、音频和 PDF，输出文本，官方上下文为 1,048,576 token。
-- **用处：** 批量做字段提取、分类、路由和边界清楚的编码子任务；遇到难判断的问题，再交给更强模型。可通过 Meta Model API 或 Muse Code 使用；每次超过 200K 输入 token 的请求适用长上下文计费。
-- **入口：** [官方 API 规格、用例与接入](https://dev.meta.ai/docs/muse-ember)。
+- **要点：** Meta 的轻量多模态执行模型。Muse Ember 1.1（`muse-ember-1.1`）和 1.0 共用请求格式，输入可含文本、图片、音频、视频和 PDF，输出文本，官方上下文为 1,048,576 token。
+- **用处：** 在 Meta Model API 或 Muse Code 批量做字段提取、分类、路由或编码子任务。已有 1.0 调用可对照改模型 ID 后重测；1.1 不再因长提示加价，旧版超过 200K 输入 token 仍适用长上下文费率。不是本地权重。
+- **入口：** [Muse Ember 1.1 产品页](https://dev.meta.ai/models/muse-ember) · [官方两代模型规格与计费文档](https://dev.meta.ai/docs/muse-ember)。
 
 ### Gemini Decisions API
 
@@ -1262,6 +1534,72 @@ tags:
 - **用处：** 对照数学题及证据检索，也可沿仓库查数据处理、预训练、中训、SFT 和训练日志。代码采用 MIT，模型和数据各按其卡片条款，不把作者的训练加速比当成推理提速。
 - **入口：** [官方代码、模型、数据与训练记录索引](https://github.com/zgcagi/ZGCM-1)。
 
+### MiniMax M4
+
+- **要点：** MiniMax 的原生多模态旗舰，发布文列 2.74T 总参数、66B 激活和约 1M 上下文，并介绍面向长上下文的 MSA2 注意力与 MFlashKV。
+- **用处：** 先通过托管 API 或 MiniMax Code 对比复杂代码、长输入和工具任务。发布文和仓库仍将开放权重列为后续，不能按激活参数推测能否本地运行。
+- **入口：** [官方发布、规格与接入](https://www.minimax.io/blog/m4) · [官方仓库与权重状态](https://github.com/MiniMax-AI/MiniMax-M4)。
+
+### Olmicro
+
+- **要点：** Ai2 的五个基础语言模型组成的控制实验系列，275M 到 2.7B。发布中间检查点，并提供训练、恢复、转换和评测代码。
+- **用处：** 对照模型尺寸、训练阶段与能力变化，或从指定步数继续训练。它是基础模型研究套件，不是开箱即用的指令助手；与训练框架 [[#Olmo Core 3]] 区分。
+- **入口：** [官方仓库、各型号及检查点索引](https://github.com/allenai/olmicro)。
+
+### Molmo 3
+
+- **要点：** Ai2 的 4B／8B 开放视觉语言系列，在视频图像理解上增加 3D 几何感知、点定位、分割和空间推理。官方公开权重、训练数据和代码。
+- **用处：** 做目标定位、跨帧指认或空间问答，分别验证指点精度、掩码质量与答复正确性；部署留意后端是否支持定位和分割输出头。
+- **入口：** [Ai2 发布与能力说明](https://allenai.org/blog/molmo3) · [官方代码](https://github.com/allenai/molmo3) · [8B 模型卡](https://huggingface.co/allenai/Molmo3-8B)。
+
+### VisionPsy2
+
+- **要点：** QVAC 发布的两档亚 1B 视觉语言模型，分别为 490M 和 850M，面向端侧文档、OCR 与图像问答。团队提供 Apache-2.0 的 Safetensors 和 GGUF 权重。
+- **用处：** 在手机或小设备比较文档读取质量、延迟和内存；发布文的延迟和内存是特定设备与量化配置，不代表所有手机。
+- **入口：** [官方技术文章与测试](https://huggingface.co/blog/qvac/visionpsy2-blog) · [850M 权重](https://huggingface.co/qvac/VisionPsy2-850M) · [490M 权重](https://huggingface.co/qvac/VisionPsy2-490M)。
+
+### Step 5
+
+- **要点：** 阶跃星辰正式 API 型号 `step-5`，支持文字、图像、视频输入和文本输出，文档列 1M 上下文、最高 64K 输出。
+- **用处：** 测长文档核对、跨文件工程或网页设计。正式端点和 [[#Step 5 Preview]] 的 `step-5-preview` 不同；公开的 Preview 权重不应当作正式版权重。
+- **入口：** [官方产品页](https://www.stepfun.com/step-5) · [正式 API 规格与计费入口](https://platform.stepfun.ai/docs/en/guides/models/step-5)。
+
+### Amazon Ergo
+
+- **要点：** Amazon 的文本型开放权重推理模型，面向编程和多步工具任务。约 1.1T 总参数、55B 激活，可用 Bedrock 或自部署，采用 Amazon Ergo Open-Weights License。
+- **用处：** 对比长程任务的通过率与总成本。供应商的 Bedrock 吞吐不是自部署保证；本版不接收图片，也不能按 55B 激活参数估算全量权重内存。
+- **入口：** [Amazon 发布与服务条件](https://www.aboutamazon.com/amazon-ergo) · [官方模型卡、许可及部署](https://huggingface.co/Amazon-FMR/Ergo)。
+
+### Qwen4-35B-A3B
+
+- **要点：** Qwen4 的 Apache-2.0 图文 MoE。主网络 35B、每 token 激活约 3B；官方另列 20B n-gram 嵌入和 2B 多 token 预测模块，原生上下文约 1M。
+- **用处：** 测长视频、跨文档推理或本地编程。显存和内存预算要把额外模块与缓存算进去，不能按名字或 3B 激活量估算；还需查后端是否支持对应模块。
+- **入口：** [官方模型卡、权重与后端说明](https://huggingface.co/Qwen/Qwen4-35B-A3B)。
+
+### MFlashKV
+
+- **要点：** [[#MiniMax M4]] 的长上下文存储组件，开放的是加速器异步读取和写入本地或远端 NVMe 的 I/O 引擎。结合 [[#MiniMax Sparse Attention 2]] 的两层超前选块，解码可预取冷 KV 块而不把全部缓存常驻显存。
+- **用处：** 评估集群高并发下的显存占用、每输出 token 耗时和峰值吞吐。官方约 99% 的降幅是 SSD 对 HBM 的单位容量价格，不是整机或单次请求成本；示例涉及裸盘 I/O，不要在有数据的盘上试写。
+- **入口：** [MiniMax 技术说明与测试口径](https://www.minimax.io/blog/mflashkv-open) · [I/O 引擎仓库及硬件要求](https://github.com/MiniMax-AI/MFlashKV)。
+
+### MiniMax Sparse Attention 2
+
+- **要点：** MiniMax M4 的块稀疏注意力。查询头共享每 token 的 KV，把历史划成 16 token 的小块；压缩的多头索引选择块，并提前两层计算索引，以重叠选择、预取与计算。
+- **用处：** 研究长上下文中「选哪些块」和「从哪里读取」的分工。原 `nv_dev#msa-v2` 入口本轮只读到 v1 说明；下方官方主仓的 MSA2 小节和论文可作为架构入口，算子分支与硬件兼容性需另核对。
+- **入口：** [官方主仓 MSA2 小节](https://github.com/MiniMax-AI/MSA#msa2) · [MSA2 论文](https://github.com/MiniMax-AI/MSA/blob/main/docs/MiniMax_Sparse_Attention_v2.pdf)。
+
+### GPT-6.3 Astra
+
+- **要点：** OpenAI 的托管推理模型 `gpt-6.3-astra`，在 ChatGPT、Codex 和 API 推出音视频理解；Codex 和 Responses API 增加持久模式，允许单项任务比普通最高推理档运行更久。
+- **用处：** 从录屏、访谈或操作视频提取证据，或让模型处理需要多轮实验的代码和工程任务。将普通模式和持久模式分开考核耗时与正确率，并给长任务明确边界、验收和停止条件。
+- **入口：** [OpenAI 发布、可用范围与示例](https://openai.com/index/introducing-gpt-6-3-astra/) · [系统卡](https://deploymentsafety.openai.com/gpt-6-3-astra)。
+
+### Nanbeige4.3-3B
+
+- **要点：** Nanbeige 的小型开放权重工具调用模型，循环使用部分 Transformer 层，非嵌入参数约 3B；从 [[#Nanbeige4.3-33B]] 蒸馏，支持思考和非思考两档。
+- **用处：** 作为本地分类、工具路由或结构化输出的小模型起点。用同一运行时和任务对比非思考档的延迟、格式遵从与成功率，不把模型卡的综合基准等同于本机速度。
+- **入口：** [官方模型卡、权重与评测设置](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)。
+
 ## 智能体编排
 
 ### AutoSwarm
@@ -1272,9 +1610,9 @@ tags:
 
 ### Claude Duet
 
-- **要点：** Anthropic 的主动式助理，可从已连接的工具整理提醒、准备后续动作，并在用户离开后继续处理任务；需要时停下来请求确认。它是应用，不是独立模型权重。
-- **用处：** 试会议准备、待办汇总和邮件草稿。先核对连接器权限，保留对外发送或改动共享内容的确认步骤。核对时仍按邀请开放研究预览，覆盖美国、印度、印度尼西亚、巴西和日本的 Pro、Max 和 Ultra 用户。
-- **入口：** [首发介绍](https://claude.com/resources/articles/claude-duet) · [产品页与等候名单](https://claude.com/product/claude-duet) · [资格与使用说明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · [安全与隐私说明](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)。
+- **要点：** Anthropic 的主动式工作助理，可从授权连接器找出待办、准备后续动作，或在后台继续执行任务。2026-12-10 结束研究预览并取消等候名单，向逾 150 个国家的 Pro、Max、Ultra 和 Team 用户开放；欧洲经济区、英国和瑞士仍未开放，Enterprise 需申请私测。
+- **用处：** 试会议准备、待办汇总和邮件草稿。先审连接器权限，保留对外发送或改动共享资料的确认步骤；新版可查看与接管浏览器，再交回任务。它是托管应用，不是独立模型权重。
+- **入口：** [取消等候名单与地区条件](https://claude.com/resources/articles/claude-duet-waitlist-lifted) · [产品页](https://claude.com/product/claude-duet) · [安全与隐私说明](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)。
 
 ### Dots
 
@@ -1466,6 +1804,18 @@ tags:
 - **用处：** 阅读 AI 提出候选、研究人员复核和功能验证之间的区别。候选与已知系统相似，并不代表功能相同，也不代表已经获得能用的基因编辑工具。
 - **入口：** [Anthropic 研究公告（结果概览）](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system)。
 
+### AlphaFold Kinome
+
+- **要点：** 以 AlphaFold 3 为基础，用三维结构预测某个蛋白磷酸化位点可能由哪些激酶修饰，并给出排序和置信度。DeepMind 与 EMBL-EBI 在 AlphaFold DB 发布人和五种模式生物的逾 1.5 亿项预计算结果，供非商业研究使用。
+- **用处：** 查细胞信号调控的候选关系，优先阅读高置信度结果，再结合独立数据判断。结构上可能发生的修饰不等于已经证实在活细胞中发生，也不是通用的临床结论。
+- **入口：** [DeepMind 发布、方法与验证范围](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) · [EMBL-EBI AlphaFold 数据库](https://alphafold.ebi.ac.uk/)。
+
+### Theta
+
+- **要点：** Weight Space Labs 的 3B 权重空间模型，用约 5 万个公开神经网络的权重训练，把网络编码为可比较的潜表示，再解码回权重；项目也提供更小检查点。
+- **用处：** 试模型相似度与谱系检索、重建及潜空间微调。解码后仍应重测原任务：官方 ResNet-50 样例的重建精度低于原版，不是无损权重压缩。
+- **入口：** [技术说明和评测](https://weightspacelabs.ai/theta/) · [代码](https://github.com/weightspacelabs/theta) · [官方 3B 权重](https://huggingface.co/weightspacelabs/theta-3B)。
+
 ## 智能体安全、数学与物理
 
 ### Claude Sabotage
@@ -1545,6 +1895,36 @@ tags:
 - **要点：** Hacktron 报告了一起涉及第三方论坛与 OpenAI 侧的跨系统安全披露。研究方称相关问题已修复；Discourse 单独发布了受影响版本与修补公告。第三方论坛不在 OpenAI 此次赏金的授权测试范围内，不宜把文章标题理解成所有 OpenAI 服务受影响。
 - **用处：** 从防御角度核查论坛组件及打包依赖是否更新，并审计论坛与内部账号、会话和权限是否隔离。按官方公告升级，并复核部署镜像确实包含修复，而不只是前端版本号刷新。
 - **入口：** [Discourse 官方修补公告与版本](https://github.com/discourse/discourse/security/advisories/GHSA-vhm9-85gw-x335) · [官方自托管镜像与维护说明](https://github.com/discourse/discourse_docker)。
+
+### Post-quantum cryptography
+
+- **要点：** Anthropic 等九家公司联合支持按美国政府指引加速迁移至 NIST 后量子密码标准。这是协调迁移的公开声明，不是公布新算法或量子机已破解现有加密。
+- **用处：** 做加密资产和第三方依赖清点，优先识别需长期保密的数据，再对照 NIST 标准与供应商实际支持状态安排迁移。
+- **入口：** [企业联合声明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) · [NIST 后量子密码标准项目](https://csrc.nist.gov/projects/post-quantum-cryptography)。
+
+### OpenAI Math：Exotic Four-Spheres
+
+- **要点：** OpenAI 数学仓库于 2026-12-04 增补第 381 组的六份手稿，提出两条构造奇异四维球面的路线。仓库更新记录称，随附 Lean 证明覆盖一个与标准四维球面同胚但不同微分同胚的光滑四维流形的存在性。
+- **用处：** 对照数学陈述、Lean 定义和依赖，以及后续勘误或同行复核。区分仓库对主存在性定理的形式化主张与其余手稿的结论，不把同组收录当作所有结论都已核验。总库入口另见 [[#OpenAI math breakthroughs]]。
+- **入口：** [12 月 4 日更新记录](https://github.com/openai/math/blob/main/history.md) · [第 381 组手稿入口](https://github.com/openai/math/blob/main/CONTENTS.md#family-381)。
+
+### Levent Alpöge：41 个 Lean 命题
+
+- **要点：** Levent Alpöge 在 2026 年 12 月发布 41 份 Lean 命题，涉及 Dedekind ζ 函数的黎曼假设、Artin 猜想、有效丢番图问题等。Rubinstein 的逐项说明指出归档里用 `sorry` 占位，没有附证明。
+- **用处：** 查原命题的量词、假设与常数，追踪后续完整证明或独立核验。把「陈述写入 Lean」和「Lean 内核检查完整证明」分开；此归档不证明黎曼假设或其他猜想。早先条目见 [[#Riemann hypothesis]]。
+- **入口：** [Rubinstein 的逐项解读与原档链接](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/) · [Alpöge 原始命题归档](https://alpo.ge/statements_only.tar.gz)。
+
+### Formal Papers 与 PaperLib
+
+- **要点：** Google DeepMind 发布的数学与计算机科学论文 Lean 4 形式化集合。PaperLib 提供共享定义与定理；作者明确说明，某些形式化依赖标注的 `megatheorem` 公理。
+- **用处：** 按论文年份定位 Lean 工程，检查 `formalization.yaml` 的公理依赖，并对照原论文的定义和结论。内核验过形式证明不代表自然语言原命题完全等价，也不代表某个依赖公理已被证明。
+- **入口：** [总索引、分年仓库和核验步骤](https://github.com/google-deepmind/formal-papers)。
+
+### HY-Math
+
+- **要点：** 腾讯混元公开 HYM140 基准中 65 道题的研究材料：52 道提供 Hy4 的题目和解法，另外 13 道随附 HyProver 的解法文稿和资料。52 道的轨迹包保留每题 8 次运行，包括失败轮次。
+- **用处：** 对照题面、解法和失败轨迹，研究数学推理如何换路线并核对中间结论；不要把公开有解法材料的数量当成 140 道全过或同行已核验。官网动态页本轮未读到正文，摘要以官方仓库为准。
+- **入口：** [混元研究页](https://hy.tencent.ai/research/hymath?langVersion=en) · [HYM140 结果与轨迹](https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/Results%20of%20benchmark%20HYM140) · [HyProver 工作流](https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyprover)。
 
 ## 行业与公司披露
 
