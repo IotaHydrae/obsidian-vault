@@ -12,8 +12,10 @@
 | [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 前端界面的视觉方向、布局、字体与交互细节 | Anthropic 官方设计技能 |
 | [code-simplifier](https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md) | 保持行为不变，简化近期修改的代码 | Anthropic 官方插件中的 Agent |
 | [wowotech](https://github.com/wowotech/wowotech.github.io/tree/main/skill/wowotech) | 检索蜗窝科技嵌入式 Linux 文章与评论 | 技能与本地文章检索脚本 |
+| [unix-philosophy](skills/unix-philosophy/SKILL.md) | 软件设计和重构，梳理模块职责、接口、数据流与故障处理 | 技能原文 |
+| [developer-python](skills/developer-python/SKILL.md) | Python 代码、CLI、测试工具与嵌入式 Linux 自动化的工程规范 | 技能原文 |
 
-除 `wowotech` 外的资料核对：2026-11-02。命令为上游提供的使用入口；安装选项、依赖与支持范围以对应仓库为准。
+表中前五项的上游资料核对于 2026-11-02。安装选项、依赖与支持范围以对应仓库为准。
 
 ## brooks-lint：代码质量与可维护性
 
@@ -64,6 +66,8 @@ REA 更适合需要实际分析工具的任务；仅收藏技能文本无法代�
 Anthropic 官方技能，适合创建页面、组件和应用界面，或重做已有界面的视觉方向。重点是让配色、字体、布局与产品主题和用户任务相符，形成明确的设计选择。
 
 工作方式是先提出精简设计计划，再对照需求复核并实现；实现时兼顾响应式、键盘焦点、减少动态效果偏好和可访问性，并在环境支持时通过截图自查。已有品牌规范或明确设计要求时，遵循具体需求。
+
+做 AI 工作台时，DawnUI 仅供参考任务组织、审批和异步反馈。源码独立实现，素材使用自有或已获商用授权的内容。[DawnUI 前端设计参考](dawnui-frontend-design-reference.md)
 
 在目标前端项目中只选择这个技能：
 

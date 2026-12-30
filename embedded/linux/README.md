@@ -11,7 +11,7 @@
 | 锁、RCU 与内存顺序 | [[Linux RCU 与内存顺序]]、[[Kernel API - spin_lock_irqsave]]、[[Kernel API - mutex]] |
 | 中断与异步处理 | [[Linux IRQ Domain 与中断控制器]]、[[Linux SoftIRQ 与 ksoftirqd]]、[[threaded-irq]]、[[Linux 驱动异步退出与资源生命周期]] |
 | 时间 | [[Linux 时间子系统]]、[[Linux hrtimer 高精度定时器]]、[[Kernel API - timer_setup]] |
-| 内存与缺页 | [[mm_struct]]、[[VMA]]、[[Linux 缺页与写时复制]]、[[Linux 页面分配 SLUB 与 CMA]]、[[Linux 内存回收与 OOM]] |
+| 内存与缺页 | [[mm_struct]]、[[VMA]]、[[Linux 缺页与写时复制]]、[[Linux 页面分配 SLUB 与 CMA]]、[[Linux 内存回收与 OOM]]、[[Linux zswap 换入与旧数据风险]]（Rockchip 6.1） |
 | 地址与 DMA | [[Kernel Address - Virtual and Physical]]、[[virt to phy]]、[[Kernel API - dma_map_single]]、[[Kernel API - copy_user]]、[[DRAM 组织与时序基础]] |
 | 常用接口 | [Linux Kernel API 笔记索引](kernel/kernel-api/README.md) |
 
@@ -28,7 +28,7 @@
 | I²C / SPI / IIO | [[Linux I2C 与 SPI 驱动数据路径]]、[[如何实例化I2C设备]]、[[i2c-dev]]、[[Trigger]] |
 | 存储和文件系统 | [[Linux 存储与文件系统]]、[[Linux VFS Page Cache 与写回]]、[[Linux 块层 BIO blk-mq 与闪存]] |
 | 串口和 TTY | [[Linux 串口与 TTY 数据路径]]、[[g_serial - systemd getty@ttyGS0]] |
-| 显示 | [[Linux DRM KMS 显示管线]]、[[panel-mipi-dbi]]、[[simple-panel-dsi]] |
+| 图形与显示 | [[mali-csf-command-submission|Mali-G610 CSF 与 GPU 命令提交]]、[[rk3588-panthor-firmware-and-black-screen|RK3588 Panthor 固件与桌面黑屏]]、[[Linux DRM KMS 显示管线]]、[[panel-mipi-dbi]]、[[simple-panel-dsi]] |
 | USB | [[USB 2.0 设备的枚举过程]]、[[USB 2.0 设备的传输过程]]、[[Linux USB URB 生命周期与断开处理]]、[[Create usb gadget via configfs]] |
 | 以太网 | [[Linux 以太网 MAC PHY 与链路]] |
 | 蓝牙 | [[Linux 蓝牙协议栈与排查]] |

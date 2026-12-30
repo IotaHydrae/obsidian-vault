@@ -22,6 +22,18 @@
 
 同步请求内部可能执行文件加载或等待加载结果；异步接口改变调用者等待方式，不等于调用和回调可以忽略设备、模块及上下文生命周期。
 
+## 启动阶段如何提供固件
+
+先用内核日志核对请求的**完整相对文件名**，再确认驱动发出请求时能访问哪个文件系统。Linux 6.18.62 的加载器优先查内建固件。文件查找会等待已启动的 initramfs 解包，然后依次查 `firmware_class.path`、`/lib/firmware/updates/$(uname -r)`、`/lib/firmware/updates`、`/lib/firmware/$(uname -r)` 和 `/lib/firmware`。使用 usrmerge 的系统通常通过 `/lib` 的符号链接访问 `/usr/lib`。
+
+| 请求发生的时机 | 放置方式与检查方法 |
+| --- | --- |
+| 真实根文件系统可访问之后 | 把文件装进目标系统的固件目录。驱动若编为模块，确认实际加载安排在切换根文件系统之后 |
+| 切换根文件系统之前，且使用 initramfs | 把固件打进**引导程序实际加载的那份** initramfs。查看归档，确认请求名及符号链接目标在早期根中均可解析 |
+| 早期需要固件，而且不用 initramfs | 用 `CONFIG_FW_LOADER=y` 和 `CONFIG_EXTRA_FIRMWARE` 内建原始固件。配置项填请求名，文件存放于 `CONFIG_EXTRA_FIRMWARE_DIR` 下的对应相对路径。更新内建固件须重编并启动新镜像 |
+
+对于 `request_firmware()` 这类整文件读取，常规文件查找返回 `-ENOENT` 后才会依配置尝试压缩文件。读取 `.zst` 需要 `CONFIG_FW_LOADER_COMPRESS=y` 和 `CONFIG_FW_LOADER_COMPRESS_ZSTD=y`。内建方式直接嵌入文件原始字节，输入须先解压。具体案例见 [[rk3588-panthor-firmware-and-black-screen|RK3588 Panthor 固件与桌面黑屏]]。
+
 ## 示例：校验并复制到自有缓冲区
 
 ```c
@@ -77,3 +89,4 @@ out_release:
 
 - [Firmware 请求文档](https://github.com/gregkh/linux/blob/v6.18.62/Documentation/driver-api/firmware/request_firmware.rst)：同步、异步和释放约定。
 - [firmware.h](https://github.com/gregkh/linux/blob/v6.18.62/include/linux/firmware.h)、[firmware_loader/main.c](https://github.com/gregkh/linux/blob/v6.18.62/drivers/base/firmware_loader/main.c)：数据结构和加载路径。
+- 启动阶段和压缩格式见 [Firmware loader Kconfig](https://github.com/gregkh/linux/blob/v6.18.62/drivers/base/firmware_loader/Kconfig) 和[内建固件的 Kbuild 规则](https://github.com/gregkh/linux/blob/v6.18.62/drivers/base/firmware_loader/builtin/Makefile)。
